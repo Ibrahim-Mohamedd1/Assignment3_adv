@@ -36,7 +36,7 @@
             Console.Write("Enter A Bracket order  = ");
             string st = Console.ReadLine();
 
-            
+
 
 
             for (int i = 0; i < st.Length; i++)
@@ -74,6 +74,7 @@
             else
                 Console.WriteLine("Not Balanced");
             #endregion
+
         }
     }
 }
